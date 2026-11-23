@@ -30,7 +30,7 @@ export default function FooterNew() {
             </p>
             <div className="flex gap-4">
               <a
-                href="https://www.instagram.com/rang.ved?igsh=MTZkNnA3MTI5NHRpZA%3D%3D&utm_source=qr"
+                href="https://www.instagram.com/rangved.events?avpt=MW1oZjJlcTlhdTA4Zg%3D%3D&utm_source=qr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-white/70 rounded-full flex items-center justify-center text-[#e07b39] hover:bg-[#e07b39] hover:text-white transition-all duration-300"
@@ -50,7 +50,7 @@ export default function FooterNew() {
                   <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
                 </svg>
               </a>
-              <a
+              {/* <a
                 href="https://youtube.com/@rangved00?si=tTfGyfO_y7YLDCZM"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -69,7 +69,7 @@ export default function FooterNew() {
                   <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
                   <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
                 </svg>
-              </a>
+              </a> */}
             </div>
           </div>
 
